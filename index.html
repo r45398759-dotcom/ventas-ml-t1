@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ventasml — panel de ventas para Tecnología UNO</title>
+<style>
+:root { --fg:#1a1a1a; --muted:#667; --line:#ddd; }
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0; color: var(--fg); background: #fafafa; line-height: 1.55; }
+header { border-bottom: 1px solid var(--line); background: #fff; padding: 0.8rem 1.2rem; display: flex; align-items: center; gap: 0.6rem; }
+header img { height: 34px; border-radius: 4px; }
+header b { font-size: 1.05rem; }
+main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.2rem 3rem; }
+h1 { font-size: 1.5rem; margin: 0.5rem 0 1rem; }
+h2 { font-size: 1.1rem; margin-top: 2rem; }
+ul { padding-left: 1.2rem; }
+li { margin: 0.35rem 0; }
+img.cap { max-width: 100%; border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; }
+.muted { color: var(--muted); font-size: 0.9rem; }
+.tag { display: inline-block; background: #e8f0fe; color: #1a56db; border-radius: 999px; padding: 0.1rem 0.7rem; font-size: 0.8rem; margin-right: 0.4rem; }
+</style>
+</head>
+<body>
+<header>
+	<img src="captura.png" alt="" style="height:34px" onerror="this.style.display='none'">
+	<b>Tecnología UNO</b>
+</header>
+<main>
+	<h1>ventasml — panel de ventas de Mercado Libre</h1>
+	<p>
+		<span class="tag">uso personal</span>
+		<span class="tag">solo mi cuenta</span>
+		<span class="tag">datos locales</span>
+	</p>
+	<p>
+		Aplicación de escritorio (GNU/Linux) para gestionar <b>mi propia cuenta de vendedor</b>
+		de Mercado Libre Argentina mediante la API oficial, con permisos de lectura y, solo para
+		mis publicaciones, escritura de precio y stock.
+	</p>
+	<h2>Qué hace</h2>
+	<ul>
+		<li><b>Notificaciones</b> de ventas nuevas, preguntas de compradores, reclamos abiertos,
+			mensajes sin leer, stock bajo y publicaciones caídas — en el escritorio y por push (ntfy).</li>
+		<li><b>Panel local</b> con ventas, preguntas (con respuesta inline), reclamos con vencimientos
+			y publicaciones (edición de precio y stock con confirmación).</li>
+		<li><b>Verificación periódica</b> cada 5 minutos vía API oficial; los tokens se renuevan solos.</li>
+	</ul>
+	<h2>Captura</h2>
+	<img class="cap" src="captura.png" alt="Panel de ventasml en una ventana de escritorio, con el logo de Tecnología UNO, tarjetas de indicadores y lista de novedades">
+	<h2>Privacidad y seguridad</h2>
+	<ul>
+		<li>Todo corre <b>localmente</b> en la computadora del vendedor; no hay servidor propio ni datos de terceros.</li>
+		<li>Los tokens OAuth se guardan cifrados por permisos de archivo (0600) en el perfil del usuario.</li>
+		<li>No accede a cuentas de otros vendedores ni expone datos públicos.</li>
+		<li>Código propio sin dependencias de terceros en la lógica de negocio.</li>
+	</ul>
+	<p class="muted">Aplicación de uso personal e in-house: opera únicamente sobre la cuenta del vendedor que la autoriza.</p>
+</main>
+</body>
+</html>
